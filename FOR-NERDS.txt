@@ -1,0 +1,77 @@
+"Casualties: Together" Co-Op Mod
+Official link: https://github.com/creaturefeaturelarry/casualties-together
+
+
+# Port Forwarding:
+This mod uses UDP protocol.
+Default port: 7790 
+
+# New Files saved:
+%LocalAppData%Low/Orsoniks/CasualtiesUnknown/mp_rule_presets.json  -  where the rule presets are saved
+%LocalAppData%Low/Orsoniks/CasualtiesUnknown/mp_settings.json  -  where the mp mod settings are saved
+%LocalAppData%Low/Orsoniks/CasualtiesUnknown/mp_banlist.json  -  is for people you banned
+%LocalAppData%Low/Orsoniks/CasualtiesUnknown/mp_save/   - is new location for save files  
+
+# Console commands:
+This mod adds multiplayer-exclusive console commands.
+
+Write "help" into the console to see them all.
+
+"rule sv_cheats 1" to enable all commands (server-only)
+"rule AllowClientCheatCommands 1" allows only local client-sided cheat commands, it does enable cheat commands for clients, commands are not synced, you must enter server console for real cheat commands like spawning and such
+"adminpriv-password" to give access to server console to a client who knows the password
+"adminpriv" to give access to server console to a client
+"admin" to enter server console as a client (to use most cheat commands) (takes password if ur not whitelisted)
+"maxplayers [number]" (default is 16)
+
+"currentrules" to see game rules
+"rule [rule name] [value]" is for:
+	- enable permadeath
+	- re-enable changing time speed 
+	- re-enable sleeping 
+	- and much more things for people to tweak the game into a better experience 
+	- at the end of the file all rules are explained 
+"kick [name]" to forcibly disconnect a player
+also some commands that require player name as input can accept macros: 
+ - "@m" (local player)  
+ - "@a" (everyone)
+ - "@r" (random)
+ - "@c" (anyone at your cursor location (or the nearest) )
+ - players can be directly referenced with their ids, like "id:0" or "id:123" 
+ - so you can do "heal @a" - which heals everyone
+ - or you can do "heal @c" - which heals someone at your cursor 
+ - or you can do "heal ClientGuy" - which heals ClientGuy 
+ - or you can do "heal id:1" - which heals ClientGuy, assuming it's their id (id is shown in the player list)
+
+"give" command is more advanced way to spawn items. it automatically loads any guns or magazines.
+
+
+
+# Available startup os command arguments:  
+--mp-immidiate-start	// start the world as soon as the game initializes 
+--mp-setstarttutorial  // requires immidiate start, makes the world start in tutorial
+--mp-verbose			// logs more info about synchronization (useful for reporing bugs)
+--mp-ip-port 127.0.0.1:7790   // override ip and port
+--mp-setname My_Custom_User_Name  // override username
+--mp-setpass 123		// override password
+--mp-starthost			// start host once the game initializes (on the specified port)
+--mp-startclient		// start client once the game initializes (it tries to connect to the specified ip instantly)
+--mp-startserver		// start dedicated server once the game initializes (on the specified port), also sets "AutoContinue" rule to true automatically
+--mp-min-plr-count	[int]	// for AutoContinue rule, it tells dedicated server what is the minimum player count to automatically start the run (does not affect run continue)
+--mp-setrule [rule] [value] // set a game rule before start, in in-game console enter "currentrules" to see them all
+--mp-runcommand		// run a in-game console command in main menu after the game and mp starts // example: "--mp-runcommand log_WASUUUP;log_another_message_idk;pasterunsettings_H4sIAAAAAAAACoWUTW4bMQyF7zLroEiaoovcoGcouqAkaoaw/kJRddyidy/lLDy2IXnhzfgD+cj3xJ9/lx+C8WV5W1qyG5WCbnk6f/u6vHkIFf89XRgDFUPO4jBVktOFfPnyvOc6E1sQKoGQh1gvJwzlUbnOULKMyl+g52sIoiFMEmjdZAdd1aGIgSLt/v9+U6UKsFBaaytde91p2mMfZQVKQ8ERBUwOVCOD4BDbEIL2mjKewUpjLLN+JiC6aRlKHq1QTrXg3uIRZjdIdqKKDFMI0NFp35izS5mjDvrnMW1yalUdMsAx89BqNSlSAsYVxzsBEbAHBxHWiTxKtEJEndbVDQ5jsuqKiz3ZgPMNYrItGu7bs1DG5YTzYR8v4Xb91FgN/1TvP8aYz2zxrG3MhHzsNuBvfR6TjoHeG7nS6qaZHGOOqqdVExm13BhL+ayKUSelz+RNDovmTp0QDFBF3U2zI6TXwCHfBvT19e5mKKUlI8Tc9krvj4uC+sCy93qOhqHrpZx6epomOGR7KKQ/RktVpx6TcEJNuSNP99N8u2neL5dBOSIm1AO1vTe4Ss/tTBgLqk516cFUWY/qfD8OTVuPmcOdJ7/+Awu79/U+BgAA"
+--mp-servername My_Server   // override server name
+--mp-nosteam			// don't attach the game to steam (this locks you only to direct IP connection mode, and server browser does not work)
+--mp-hoststeam [public/private/friendsonly]   // create lobby when the game initializes
+
+
+DEDICATED SERVER EXAMPLE: 
+"CasualtiesUnknown.exe -screen-fullscreen 0 -screen-height 360 -screen-width 640 --mp-ip-port 127.0.0.1:7790 --mp-setrule AllowJoinWhileInGame 1 --mp-setrule PLAYER_COUNT_LIMIT 64 --mp-setname Krokosha --mp-runcommand loadcustommusic --mp-startserver --mp-verbose --mp-min-plr-count 16 --mp-immidiate-start"
+
+
+
+
+
+# All game rules:
+ are listed in "currentrules" console command
+
