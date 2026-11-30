@@ -11,7 +11,7 @@ An independent fork of the online multiplayer co-op mod for
 
 **English** · [Русский](README.ru.md)
 
-[Releases](../../releases) · [Report an issue](../../issues) · [Original project](https://github.com/creaturefeaturelarry/casualties-together)
+[Releases](../../releases) · Discord: `someevilace` · [Original project](https://github.com/creaturefeaturelarry/casualties-together)
 
 ![Upstream game version](https://img.shields.io/badge/Upstream_game_version-v1.0.2-darkgreen?style=flat-square&logo=steam)
 ![Independent fork](https://img.shields.io/badge/Independent-Fork-527f9c?style=flat-square&logo=github)
@@ -26,16 +26,22 @@ This is **not a new multiplayer mod built from scratch**. It is my own take on C
 
 The focus of this fork is simple: more useful features, quality-of-life improvements, bug fixes and reworks of existing systems, while keeping the original co-op experience recognizable.
 
-- **Additions** — useful new functionality.
-- **Fixes** — addressing bugs and rough edges.
-- **Reworks** — revisiting existing systems and mechanics.
-- **Quality of life** — making multiplayer more comfortable to play.
-
-For the actual changes in each version, check the [fork's releases](../../releases) and commit history. The feature list below describes the original mod's baseline; it is not a list of features introduced by this fork.
-
 **Fork maintained by [SomeEvilAce](https://github.com/SomeEvilAce).** All credit for the original mod belongs to its developers and contributors.
 
-## 02 / Installation
+## 02 / What's different?
+
+Same co-op foundation, a different direction. The goal is to make the existing multiplayer experience more useful, comfortable and reliable without starting over from scratch.
+
+| Area | Focus of this fork |
+| --- | --- |
+| `ADD` | New useful features and additions to the co-op experience. |
+| `FIX` | Bug fixes and improvements to reliability. |
+| `REWORK` | Revisiting and improving existing systems and mechanics. |
+| `QOL` | Small and meaningful changes that make co-op more comfortable. |
+
+These are the areas of development, not a version-specific changelog. For specific implemented changes, see the [fork's releases](../../releases) and commit history. The upstream feature reference below is separate from this fork's additions.
+
+## 03 / Installation
 
 ### Requirements
 
@@ -77,18 +83,20 @@ This tells Proton to load BepInEx.
 
 </details>
 
-## 03 / Important notes
+## 04 / Important notes
 
 > [!WARNING]
-> If you encounter glitches, crashes or other issues while using the mod, report them to the mod maintainers — **not to the original game developer**.
+> If you encounter bugs, glitches, crashes or other issues while using **this fork**, report them directly to me — **`someevilace` on Discord**.
+>
+> Do not contact the original Casualties: Together developers or the developer of Casualties: Unknown about issues encountered in this fork. They are not responsible for my changes.
 
 - If installation fails, double-check the steps and try again.
 - If Steam lobbies do not work, launch the game directly from your Steam library.
 - A good internet connection is recommended.
 - To return to singleplayer, use **Settings → General → Deactivate MP Mod**.
-- Report fork-specific problems in this repository's [Issues](../../issues). For the original mod, see the [upstream Discord](https://discord.gg/FrBX3srzzG).
+- When reporting a bug to me on Discord, include the fork version, what happened, steps to reproduce it and logs or screenshots if available.
 
-## 04 / Co-op features
+## 05 / Co-op features
 
 The following is the upstream feature baseline.
 
@@ -159,7 +167,7 @@ The upstream mod is intended for simple co-op, not competitive multiplayer. It d
 
 These are upstream limitations; do not assume this fork has removed them unless explicitly documented.
 
-## 05 / Console and development
+## 06 / Console and development
 
 <details>
 <summary><b>Enable all console commands</b></summary>
@@ -187,7 +195,7 @@ Clients need admin privileges to access server console mode. The upstream comman
 
 </details>
 
-## 06 / Credits
+## 07 / Credits
 
 This fork would not exist without the original Casualties: Together team. The in-game **About** menu also contains credits.
 
