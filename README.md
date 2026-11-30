@@ -1,225 +1,228 @@
+<div align="center">
+
 ![Casualties: Together](https://github.com/creaturefeaturelarry/casualties-together/raw/refs/heads/main/.github/ct6.png)
 
+# Casualties: Together // Fork
 
+**Survive together. Make co-op a little better.**
 
-![Stars](https://img.shields.io/github/stars/creaturefeaturelarry/casualties-together?style=flat-square&label=Stars&color=orange&logo=github)
-![Latest Release](https://img.shields.io/github/v/release/creaturefeaturelarry/casualties-together?style=flat-square&include_prereleases&logo=github&label=Version)
-![Github Downloads](https://img.shields.io/github/downloads/creaturefeaturelarry/casualties-together/total?style=flat-square&color=blue&logo=github&label=Downloads)
-![Nexus Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimmyking9999999%2FMetadata-generator%2Fmain%2Fbadges%2Fcasualties-together.json&style=flat-square)
-![Game Version](https://img.shields.io/badge/Game_Version-v1.0.2-darkgreen?style=flat-square&logo=steam)
+An independent fork of the online multiplayer co-op mod for
+[Casualties: Unknown](https://store.steampowered.com/app/4576510).
 
+**English** · [Русский](README.ru.md)
 
+[Releases](../../releases) · [Report an issue](../../issues) · [Original project](https://github.com/creaturefeaturelarry/casualties-together)
 
-### Online Multiplayer Co-op mod for game ["Casualties: Unknown"](https://store.steampowered.com/app/4576510)  
+![Upstream game version](https://img.shields.io/badge/Upstream_game_version-v1.0.2-darkgreen?style=flat-square&logo=steam)
+![Independent fork](https://img.shields.io/badge/Independent-Fork-527f9c?style=flat-square&logo=github)
 
+</div>
 
-![Casualties: Together](https://img.shields.io/badge/Casualties%3A%20Together%20Mod%20Discord-%235865F2.svg?logo=discord&logoColor=white)   ![Target Planet](https://img.shields.io/badge/Official%20Casualties%3A%20Unknown%20Discord-%235865F2.svg?logo=discord&logoColor=white)
+---
 
-## Support developer:
+## 01 / About this fork
 
-!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)
+This is **not a new multiplayer mod built from scratch**. It is my own take on Casualties: Together, built on the work of its original developers.
 
-# Install Guide:
+The focus of this fork is simple: more useful features, quality-of-life improvements, bug fixes and reworks of existing systems, while keeping the original co-op experience recognizable.
 
-### Requirements:
+- **Additions** — useful new functionality.
+- **Fixes** — addressing bugs and rough edges.
+- **Reworks** — revisiting existing systems and mechanics.
+- **Quality of life** — making multiplayer more comfortable to play.
 
-Download Game: https://store.steampowered.com/app/4576510  
+For the actual changes in each version, check the [fork's releases](../../releases) and commit history. The feature list below describes the original mod's baseline; it is not a list of features introduced by this fork.
 
-Download BepInEx: https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip  
+**Fork maintained by [SomeEvilAce](https://github.com/SomeEvilAce).** All credit for the original mod belongs to its developers and contributors.
 
-Download Co-op Mod: [https://www.nexusmods.com/scavprototype/mods/67](https://www.nexusmods.com/scavprototype/mods/67?tab=files)  
+## 02 / Installation
 
+### Requirements
 
+| Component | Download |
+| --- | --- |
+| Casualties: Unknown | [Steam](https://store.steampowered.com/app/4576510) |
+| BepInEx 5.4.23.5 (Windows x64) | [Download ZIP](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip) |
+| This fork | [GitHub Releases](../../releases) |
+| Original mod (upstream, not this fork) | [Nexus Mods](https://www.nexusmods.com/scavprototype/mods/67?tab=files) |
 
+> The upstream README lists game version v1.0.2. Check the fork's release notes for its actual compatibility and packaging. The steps below assume the original archive layout.
 
-### Click to show full install guide.
+<details>
+<summary><b>Windows — full installation guide</b></summary>
 
+1. Download the required files.
+2. Open the game directory: in Steam, right-click the game and choose **Manage → Browse local files**.
+3. Extract `BepInEx*.zip` into the game directory.
+4. Extract `MPMod*.zip`, open its `mod` folder and move the contents into the game directory.
+5. The result should look like the original installation example below.
 
+![Example of the game directory after installation](https://github.com/creaturefeaturelarry/casualties-together/raw/refs/heads/main/.github/tut_1.png)
 
-1. Download all the prerequisistes ^^^^^^
-2. Go to the game root directory.
-   - In Steam, Right click on the game.
-     - Click `Manage > Browse local files`
-3. Unzip `BepInEx*.zip` into the game root directory.
-4. Unzip `MPMod*.zip`, open `mod` folder and move the contents into the game root directory.
-5. Now it should look like this
+6. Return to Steam and press **Play**.
+7. Multiplayer buttons should appear in the main menu.
 
-![alt text](https://github.com/creaturefeaturelarry/casualties-together/raw/refs/heads/main/.github/tut_1.png)
+</details>
 
-7. Go back to steam and click **Play**.
-8. In main menu, multiplayer related buttons should appear.
-   - (To go back to singleplayer you need to press the `Deactivate MP Mod` button in `Settings > General`!)
-9. (optional) Upvote/Share/Support the mod.
+<details>
+<summary><b>Linux / Proton</b></summary>
 
-FOR LINUX USERS
+Follow the same installation steps, then add this to the game's Steam launch options:
 
-1. Add this to launch options `WINEDLLOVERRIDES="winhttp=n,b" %command%`
-   - It tells proton to load BepInEx.
+```sh
+WINEDLLOVERRIDES="winhttp=n,b" %command%
+```
 
-  
+This tells Proton to load BepInEx.
 
+</details>
 
-# Warning:
+## 03 / Important notes
 
-If installation doesn't work, Try again.
+> [!WARNING]
+> If you encounter glitches, crashes or other issues while using the mod, report them to the mod maintainers — **not to the original game developer**.
 
-- Or cry at people in "Casualties: Together" discord server: [https://discord.gg/FrBX3srzzG](https://discord.gg/FrBX3srzzG)
+- If installation fails, double-check the steps and try again.
+- If Steam lobbies do not work, launch the game directly from your Steam library.
+- A good internet connection is recommended.
+- To return to singleplayer, use **Settings → General → Deactivate MP Mod**.
+- Report fork-specific problems in this repository's [Issues](../../issues). For the original mod, see the [upstream Discord](https://discord.gg/FrBX3srzzG).
 
-Make sure to launch the game through Steam Library if Steam Lobbies don't work.
+## 04 / Co-op features
 
-It's recommended to have good internet connection for optimal experience.
+The following is the upstream feature baseline.
 
-!!!  
+| System | Features |
+| --- | --- |
+| Multiplayer | Steam lobbies, dedicated server support (not truly headless) |
+| Communication | Voice and text chat, in-game voice effects, location markers |
+| Survival | Shared body temperature, slower hunger and thirst, carrying incapacitated players |
+| Teamwork | Player interaction, healing, inventory access, feeding |
+| Death | Spectator mode, respawning at the next layer, trader revival |
+| Rules | Individual Unchipped option, configurable host rules |
 
-IF YOU ENCOUNTER ANY GLITCHES, CRASHES, OTHER ISSUES - BLAME THE MOD, NOT THE ORIGINAL DEVELOPER OF THE GAME  
+<details>
+<summary><b>Full gameplay and rules reference</b></summary>
 
-!!!
+### Survival and communication
 
-To go back to singleplayer you need to press the `Deactivate MP Mod` button in `Settings > General`!
+- Sleeping is disabled by default (`EnableSleep`).
+- Time-scale buttons are disabled. Do **not** try to re-enable them.
+- Friendly fire can be enabled with `PVP`.
+- Middle-click to mark a location for other players.
+- Stay near other players to share body temperature.
+- Text and voice chat depend on the character's ability to speak; speech distortions also affect messages.
+- The MP3 player acts as a boombox instead of replacing background music.
 
-# Features:
+### Player interaction
 
-Steam Lobbies  
+Right-click another player to open the interaction menu:
 
-Real voice chat with in-game effects.  
+- Inspect their health panel and perform available actions.
+- Inspect their inventory and take items.
+- Use usable items on them, including feeding.
 
-Middle Mouse Button to point at a location.  
+### Death and progression
 
-Right click to interact and heal other players.  
- 
-Stay close to others to share body temperature.  
+- Dead players enter spectator mode.
+- Dead players respawn when living players reach the next layer, unless `Permadeath` is enabled.
+- Traders can revive players.
+- By default, half of the players must reach the end to advance to the next layer (`LayerFinishConditionPlayerPercent`).
+- Players who fall too far behind and take too long are killed.
+- Only the host receives the prompt to continue the run.
+- The DrillPod requires all players to be inside to proceed.
 
-Spectator mode when dead.  
+### Health and other mechanics
 
-Sleeping is disabled.  
+- Health decays much faster without nearby teammates (`AdditionalHealthDecay`).
+- Health regeneration is boosted (`AdditionalHealthRegen`).
+- Players can eat fallen teammates.
+- `CanAmputateHealthyPlayers` allows taking limbs from living players.
+- Traders' first-impression reputation is based on the most attractive player in the group.
 
-Hunger and thirst is slowed down.  
+Most features can be adjusted in the in-game console. Only the host can change rules:
 
-Carrying incapacitated players.  
+```text
+rule [rule name] [new value]
+```
 
-Any dead players respawns at next layer.  
+</details>
 
-Unchipped option is individual.  
+### Technical limitations
 
-Most of these features can be tweaked in the in-game console.  
+The upstream mod is intended for simple co-op, not competitive multiplayer. It does not have:
 
-Also this mod can run as a dedicated server. (its not real headless)  
+- Client-side prediction
+- Network ownership
+- Deterministic RNG
+- Anti-cheat
 
+These are upstream limitations; do not assume this fork has removed them unless explicitly documented.
 
-There's no client prediction.  
+## 05 / Console and development
 
-There's no network ownership.  
+<details>
+<summary><b>Enable all console commands</b></summary>
 
-There's no deterministic RNG.  
+The host must run:
 
-There's no anticheat.   
+```text
+rule sv_cheats 1
+```
 
-This mod only adds a simple co-op experience to the game.  
+Clients need admin privileges to access server console mode. The upstream commands are `adminpriv [player]` or `adminpriv-password`.
 
+</details>
 
-# Full feaure list:
+<details>
+<summary><b>Build from source</b></summary>
 
-Disabled sleeping. (tied to the rule "EnableSleep" )  
+1. Run `scripts/prepare_workspace.py` to copy the game and install BepInEx.
+2. Open the project (Visual Studio 2022 is recommended).
+3. Compile the project.
+4. Press F5.
+5. Launch multiple game instances manually or using scripts to test multiplayer.
 
-Disabled time scale buttons. (don't try re-enable this actually)  
+![Cat reaction](https://media1.tenor.com/m/qPyvaruhJsYAAAAd/drooling-cat-lord-im-one.gif)
 
-Player friendly fire can be enabled with the "PVP" rule.  
+</details>
 
-Middle mouse click to highlight a location at your cursor, for the other players to see.  
+## 06 / Credits
 
-Stand close to other players to share body temperature.  
+This fork would not exist without the original Casualties: Together team. The in-game **About** menu also contains credits.
 
+### Fork
 
-Text chat and Voice chat are dependent on your characters ability to speak, same distortions apply to your messages.  
+[SomeEvilAce](https://github.com/SomeEvilAce) — fork maintainer; additions, fixes and reworks.
 
-MP3 Player now is a boombox instead of replacing background music.  
+### Original project
 
+- [Creature](https://github.com/creaturefeaturelarry) — upstream owner (as listed in the original README).
+- [Krokosha666](https://github.com/Krokosha666) — original developer (retired).
 
-Right click on a player to open a player interaction context menu.
+### Original contributors
 
-- Inspect health panel and perform any actions.
-- Inspect their inventory and take their items. 
-- Use any usable item on them (Feeding).
+- [Dune](https://github.com/Jyan-sei) — synchronization, optimizations, optimization/inventory/skin mod (MSR) merges, memory leak fixes, bug fixes, netcode, full release update, skin editor site.
+- [VtLoader](https://github.com/vtloader) — bug fixes and localization.
+- [Sharkmare](https://github.com/Sharkmare) — skin (MSR) fixes and improvements, UI and netcode fixes, bug fixes.
+- [Dogederp](https://github.com/dogederp) — Multiplayer Sprite Replacer (MSR) and its maintenance.
 
-When a player dies, they are put into spectator mode.
+[Gary the Cat](https://github.com/GarytheCat89), [Dannad](https://github.com/danxnader), [Meow](https://github.com/SprightlyHawk8), [Jimmyking](https://github.com/jimmyking9999999), [Kidihh](https://github.com/Kidihh), [Dawn](https://github.com/hehdawn), [mayzmae](https://github.com/mayzmae), ItsVoidSK — and all the playtesters.
 
-- All dead players respawn after living players reach the next level.
-- (if rule "Permadeath" is true, respawns are disabled)
-- Player can be revived from traders.
-
-To continue to the next layer, half of all players must reach the end. 
-
-- Straggles will get killed if they take too long.
-- Only the Host gets prompted to continue the run.
-- DrillPod works the same, all players must be in the pod to continue.
-- (tweaked by the rule "LayerFinishConditionPlayerPercent")
-
-Player health regen and decay is tweaked.
-
-- Death is much faster if there are no comrades nearby. ( tweaked by the "AdditionalHealthDecay" rule )
-- Health regeneration is boosted. ( tweaked by the "AdditionalHealthRegen" rule)
-
-All these rules can be changed only by the Host by running the command "rule [rule name] [new value]"  
-
-
-You can eat your friends after they died. 
-
-- The rule "CanAmputateHealthyPlayers" allows you to steal limbs of living players.
-
-Traders first impression reputation is calculated from the prettiest of the bunch.  
-
-
-# How to enable all console commands:
-
-The Host must enter this console command:  
-
-`rule sv_cheats 1`  
-
-**To let Client into server console mode they need "admin" privilege.**  
-
-      **(Given by "adminpriv [player]" or "adminpriv-password")**
-
-# Building:
-
-Run script `scripts/prepare_workspace.py`
-
-It copies the game and installs bepinex.
-
-**Visual Studio 2022** is recommended.
-
-Open the project and compile it.
-
-Hit F5
-
-You have to launch multiple instances of the game manually or using scripts.
-
-Uuhh ![](https://media1.tenor.com/m/qPyvaruhJsYAAAAd/drooling-cat-lord-im-one.gif)   
-
-# Credits:
-
-Credits are listed in "About" menu inside the mod.  
-
-[Creature](https://github.com/creaturefeaturelarry) Current owner.  
-
-[Krokosha666](https://github.com/Krokosha666) Original developer. (Retired)
-
-### Contributors:
-
-[Dune](https://github.com/Jyan-sei) - Sync, Optimizations, Optimization/Inventory/Skin mod (msr) merges, Memory leak fixes, Bug fixes, Netcode, Full release update, Skin editor site  
-
-[VtLoader](https://github.com/vtloader) - Bug fixes, Locale  
-
-[Sharkmare](https://github.com/Sharkmare) - Skin (msr) bug fixes + improvements, UI fixes, Netcode fixes, Bug fixes  
-  
-[Dogederp](https://github.com/dogederp) - Multiplayer Sprite Replacer (msr) + maintenance of it
-
-[Gary the Cat](https://github.com/Garythecat89), [Dannad](https://github.com/danxnader), [Meow](https://github.com/SprightlyHawk8), [Jimmyking](https://github.com/jimmyking9999999), [Kidihh](https://github.com/Kidihh), [Dawn](https://github.com/hehdawn), [mayzmae](https://github.com/mayzmae), ItsVoidSK  
-
-...And a bunch of playtesters
-
-### Supporters:
+<details>
+<summary><b>Original project's supporters (preserved credits)</b></summary>
 
 `Bleh :P, EthanTheProtogen, RoyMartini, Jazun, Alexx__, vega, Zmechol1337, plasterjello, Doctor Callico, vivikat, Ariyah, killthebudget, _stuck_, ShaoAZ, JameisonAus, Kidi, BluBerryToaster, Katomou, Nemean_Lion732, Locko2265, Trenchburner, TheBoathead, Diesel, Malbyte, KaliVasquez, Mitirich, Shiro, ChrisTheDragon`
 
+</details>
 
+---
 
+<div align="center">
+
+**Casualties: Together // Fork**  
+Built on the work of the original team. Developed further by SomeEvilAce.
+
+[Original repository](https://github.com/creaturefeaturelarry/casualties-together) · [Русский](README.ru.md)
+
+</div>
