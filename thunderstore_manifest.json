@@ -1,11 +1,11 @@
 {
-    "name": "CasualtiesTogether",
-    "author": "Creature",
-    "website_url": "https://buymeacoffee.com/casualtiestogether",
-    "description": "Multiplayer Co-op mod for Casualties: Unknown",
+    "name": "CasualtiesTogether: Fork",
+    "author": "SomeEvilAce",
+    "website_url": "https://acey.acecloud.space",
+    "description": "Fork of Multiplayer Co-op mod for Casualties: Unknown",
     "dependencies": [
         "BepInEx-BepInExPack-5.4.2305",
-	"Jimmyking-CUCoreLib-1.1.0"
+	    "Jimmyking-CUCoreLib-1.1.0"
     ]
 
 }
