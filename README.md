@@ -1,10 +1,11 @@
 <div align="center">
 
-![Casualties: Together](https://github.com/creaturefeaturelarry/casualties-together/raw/refs/heads/main/.github/ct6.png)
+![Casualties: Unethical](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/blob/main/docs/icons/logo%20with%20geofruin%20now%20normal%20ig.png?raw=true)
 
-# Casualties: Together // Fork
+# A better way to play Casualities: Unknown with friends!
 
-**Survive together. Make co-op a little better.**
+
+ **Survive together! Make co-op a little better and more fun.**
 
 An independent fork of the online multiplayer co-op mod for
 [Casualties: Unknown](https://store.steampowered.com/app/4576510).
