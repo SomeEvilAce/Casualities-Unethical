@@ -18,6 +18,10 @@ An independent fork of [Casualties: Together](https://github.com/creaturefeature
 
 ---
 
+## 00 / What is this?
+
+**Casualties: Unethical** is a co-op mod for **Casualties: Unknown**. One player hosts a lobby, and friends join to play through runs together. This build requires the full Steam version of the game.
+
 ## 01 / About this fork
 
 **Casualties: Unethical** builds on Casualties: Together. It keeps the original co-op, voice chat and Steam lobbies, but most of the multiplayer interface has been redesigned.
