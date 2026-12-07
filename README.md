@@ -12,6 +12,7 @@ An independent fork of [Casualties: Together](https://github.com/creaturefeature
 
 ![Game version: 1.0.2](https://img.shields.io/badge/Game_version-1.0.2-darkgreen?style=flat-square&logo=steam)
 ![Independent fork](https://img.shields.io/badge/Independent-Fork-527f9c?style=flat-square&logo=github)
+[![Star me!](https://img.shields.io/github/stars/SomeEvilAce/Casualities-Unethical?style=flat-square&logo=github&label=Star%20me%21&color=e3b341)](https://github.com/SomeEvilAce/Casualities-Unethical)
 
 </div>
 
