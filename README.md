@@ -52,7 +52,6 @@ The fork is still in development. Next up: new mechanics for co-op, reworks of e
 | <img src="./docs/icons/03_bepinex.png" width="32" alt=""> | **BepInEx 5.4.23.5 (Windows x64)** | [Download the BepInEx ZIP](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip). |
 | <img src="./docs/icons/-1_logo-boxed-indev-logo-while-we-searching-for-an-artist.png" width="32" alt=""> | **Casualties: Unethical (forkA1)** | Under [Release assets](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases/tag/v5.5.6-fork.A1), download the mod ZIP, not **Source code (zip)**. CUCoreLib is already included. |
 
-<details>
 <summary><b>Windows installation</b></summary>
 
 1. In your Steam Library, right-click **Casualties: Unknown** and select **Manage > Browse local files**.
@@ -64,7 +63,6 @@ The fork is still in development. Next up: new mechanics for co-op, reworks of e
 
 5. Launch the game from Steam. The multiplayer buttons should appear in the main menu.
 
-</details>
 
 <details>
 <summary><b>Linux / Steam Deck (Proton)</b></summary>
