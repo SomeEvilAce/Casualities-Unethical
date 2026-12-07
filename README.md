@@ -1,20 +1,16 @@
 <div align="center">
 
-![Casualties: Unethical](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/blob/main/docs/icons/logo%20with%20geofruin%20now%20normal%20ig.png?raw=true)
+<img src="./docs/icons/-1_logo-with-geofruit.png?raw=true" alt="Casualties: Unethical" width="640">
 
-# A better way to play Casualities: Unknown with friends!
+# Bad decisions are better with friends!! <img src="./docs/icons/veryhappy.png" width="30" alt="">
 
+An independent fork of [Casualties: Together](https://github.com/creaturefeaturelarry/casualties-together) for [Casualties: Unknown](https://store.steampowered.com/app/4576490/Casualties_Unknown/).
 
- **Survive together! Make co-op a little better and more fun.**
+**English** · [Русский](./README.ru.md)
 
-An independent fork of the online multiplayer co-op mod for
-[Casualties: Unknown](https://store.steampowered.com/app/4576510).
+[Download on GitHub](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases) · Discord: `someevilace` · [Original Together](https://github.com/creaturefeaturelarry/casualties-together)
 
-**English** · [Русский](README.ru.md)
-
-[Releases](../../releases) · Discord: `someevilace` · [Original project](https://github.com/creaturefeaturelarry/casualties-together)
-
-![Upstream game version](https://img.shields.io/badge/Upstream_game_version-v1.0.2-darkgreen?style=flat-square&logo=steam)
+![Game version: 1.0.2](https://img.shields.io/badge/Game_version-1.0.2-darkgreen?style=flat-square&logo=steam)
 ![Independent fork](https://img.shields.io/badge/Independent-Fork-527f9c?style=flat-square&logo=github)
 
 </div>
@@ -23,83 +19,80 @@ An independent fork of the online multiplayer co-op mod for
 
 ## 01 / About this fork
 
-This is **not a new multiplayer mod built from scratch**. It is my own take on Casualties: Together, built on the work of its original developers.
+**Casualties: Unethical** builds on Casualties: Together. It keeps the original co-op, voice chat and Steam lobbies, but most of the multiplayer interface has been redesigned.
 
-The focus of this fork is simple: more useful features, quality-of-life improvements, bug fixes and reworks of existing systems, while keeping the original co-op experience recognizable.
-
-**Fork maintained by [SomeEvilAce](https://github.com/SomeEvilAce).** All credit for the original mod belongs to its developers and contributors.
+Maintained by [SomeEvilAce](https://github.com/SomeEvilAce). The fork is based on [Together 5.5.6](https://github.com/creaturefeaturelarry/casualties-together/releases/tag/v5.5.6). Credit for the original mod belongs to the [Together team](#07--credits).
 
 ## 02 / What's different?
 
-Same co-op foundation, a different direction. The goal is to make the existing multiplayer experience more useful, comfortable and reliable without starting over from scratch.
+| | Feature | In this fork |
+| :---: | --- | --- |
+| <img src="./docs/icons/02_save_boxed.png" width="70" alt=""> | **Game Save** | Create, select, rename or archive multiplayer run slots. Your existing Together save stays under **Original slot**. The host can save mid-run, and each save card shows the mode, players, date and layer. |
+| <img src="./docs/icons/02_menu_boxed.png" width="70" alt=""> | **Menus** | The multiplayer menu, Game Save, Skins and player list were redesigned, with new layouts and transitions. The optional radial layout has shortcuts to **Multiplayer Settings**, **Players** and **Skins**. The original pause menu is still the default. |
+| <img src="./docs/icons/02_pod_boxed.png" width="70" alt=""> | **Custom pod art** | Put `Gen/main.png` and an optional `Gen/alt.png` in a skin slot. The images stay local and aren't forcibly pixelated. |
+| <img src="./docs/icons/02_multiplayer_boxed.png" width="70" alt=""> | **Multiplayer** | Rejoin the last lobby after a disconnect. **Unchipped** follows the host by default, but each player can choose for themselves. |
+| <img src="./docs/icons/02_ui_boxed.png" width="70" alt=""> | **UI fixes** | Menus no longer stack, and the **Skins** button stays clickable. |
 
-| Area | Focus of this fork |
-| --- | --- |
-| `ADD` | New useful features and additions to the co-op experience. |
-| `FIX` | Bug fixes and improvements to reliability. |
-| `REWORK` | Revisiting and improving existing systems and mechanics. |
-| `QOL` | Small and meaningful changes that make co-op more comfortable. |
+### Multiplayer stability & sync
 
-These are the areas of development, not a version-specific changelog. For specific implemented changes, see the [fork's releases](../../releases) and commit history. The upstream feature reference below is separate from this fork's additions.
+- Fixed sync issues that could make buildings, ropes and vines appear out of sync between players.
+- Fixed sync for dropped items and ammo counts during automatic fire.
+- New runs no longer inherit temporary player or item state from the previous run. Save cards show the layer where the run will actually resume.
+
+The 30-second player checkpoint timer was removed; layer transitions still autosave. For the full list, see the [forkA1 release notes](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases/tag/v5.5.6-fork.A1).
+
+### What's next
+
+The fork is still in development. Next up: new mechanics for co-op, reworks of existing mechanics, and more usability and stability improvements.
 
 ## 03 / Installation
 
-### Requirements
-
-| Component | Download |
-| --- | --- |
-| Casualties: Unknown | [Steam](https://store.steampowered.com/app/4576510) |
-| BepInEx 5.4.23.5 (Windows x64) | [Download ZIP](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip) |
-| This fork | [GitHub Releases](../../releases) |
-| Original mod (upstream, not this fork) | [Nexus Mods](https://www.nexusmods.com/scavprototype/mods/67?tab=files) |
-
-> The upstream README lists game version v1.0.2. Check the fork's release notes for its actual compatibility and packaging. The steps below assume the original archive layout.
+| | Component | Where to get it |
+| :---: | --- | --- |
+| <img src="./docs/icons/03_steam.png" width="32" alt=""> | **Casualties: Unknown 1.0.2** | Get the [full game on Steam](https://store.steampowered.com/app/4576490/Casualties_Unknown/), not the demo. |
+| <img src="./docs/icons/03_bepinex.png" width="32" alt=""> | **BepInEx 5.4.23.5 (Windows x64)** | [Download the BepInEx ZIP](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip). |
+| <img src="./docs/icons/-1_logo-boxed-indev-logo-while-we-searching-for-an-artist.png" width="32" alt=""> | **Casualties: Unethical (forkA1)** | Under [Release assets](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases/tag/v5.5.6-fork.A1), download the mod ZIP, not **Source code (zip)**. CUCoreLib is already included. |
 
 <details>
-<summary><b>Windows — full installation guide</b></summary>
+<summary><b>Windows installation</b></summary>
 
-1. Download the required files.
-2. Open the game directory: in Steam, right-click the game and choose **Manage → Browse local files**.
-3. Extract `BepInEx*.zip` into the game directory.
-4. Extract `MPMod*.zip`, open its `mod` folder and move the contents into the game directory.
-5. The result should look like the original installation example below.
+1. In your Steam Library, right-click **Casualties: Unknown** and select **Manage > Browse local files**.
+2. If BepInEx 5 isn't installed yet, extract its ZIP into the game folder, next to the game executable.
+3. If you're switching from original Together, remove its plugin files before installing the fork. Don't install both versions at once.
+4. Open `BepInEx/plugins` inside the fork ZIP. Copy the `Together` folder and `CUCoreLib.dll` into the game's `BepInEx/plugins` folder. They should sit next to each other, not one inside the other.
 
-![Example of the game directory after installation](https://github.com/creaturefeaturelarry/casualties-together/raw/refs/heads/main/.github/tut_1.png)
+   ![Copy Together and CUCoreLib.dll into the game's BepInEx/plugins folder](./docs/icons/guide_how_to_install_the_mod_v2.png)
 
-6. Return to Steam and press **Play**.
-7. Multiplayer buttons should appear in the main menu.
+5. Launch the game from Steam. The multiplayer buttons should appear in the main menu.
 
 </details>
 
 <details>
-<summary><b>Linux / Proton</b></summary>
+<summary><b>Linux / Steam Deck (Proton)</b></summary>
 
-Follow the same installation steps, then add this to the game's Steam launch options:
+Follow the same steps using the Windows x64 build of BepInEx. Before launching, go to **Properties > General > Launch Options** in Steam and add:
 
 ```sh
-WINEDLLOVERRIDES="winhttp=n,b" %command%
+WINEDLLOVERRIDES="winhttp.dll=n,b" %command%
 ```
 
-This tells Proton to load BepInEx.
+This lets Proton load BepInEx. See the [BepInEx Proton guide](https://docs.bepinex.dev/articles/advanced/proton_wine.html) for details.
 
 </details>
 
-## 04 / Important notes
+## 04 / Troubleshooting
 
-> [!WARNING]
-> If you encounter bugs, glitches, crashes or other issues while using **this fork**, report them directly to me — **`someevilace` on Discord**.
->
-> Do not contact the original Casualties: Together developers or the developer of Casualties: Unknown about issues encountered in this fork. They are not responsible for my changes.
+- **No multiplayer buttons?** Make sure you installed BepInEx into the folder with the game executable and that `Together/CasualtiesMP.dll` and `CUCoreLib.dll` are under `BepInEx/plugins` as shown above.
+- **Can't see or join a lobby?** Launch from the Steam Library and make sure everyone is using the same build.
+- **Going back to singleplayer?** Use **Settings > General > Deactivate MP Mod**.
+- **Moving saves from another mod?** Importing QoL Unknown saves is not supported.
 
-- If installation fails, double-check the steps and try again.
-- If Steam lobbies do not work, launch the game directly from your Steam library.
-- A good internet connection is recommended.
-- To return to singleplayer, use **Settings → General → Deactivate MP Mod**.
-- When reporting a bug to me on Discord, include the fork version, what happened, steps to reproduce it and logs or screenshots if available.
+> [!IMPORTANT]
+> For issues with this fork, message **`someevilace` on Discord**, not the original Together team or the base game developer. Include your fork version, what happened, and steps to reproduce it. Logs or screenshots help.
 
 ## 05 / Co-op features
 
-The following is the upstream feature baseline.
+These features come from original Together. The fork-specific changes are listed above.
 
 | System | Features |
 | --- | --- |
@@ -108,7 +101,7 @@ The following is the upstream feature baseline.
 | Survival | Shared body temperature, slower hunger and thirst, carrying incapacitated players |
 | Teamwork | Player interaction, healing, inventory access, feeding |
 | Death | Spectator mode, respawning at the next layer, trader revival |
-| Rules | Individual Unchipped option, configurable host rules |
+| Rules | Configurable host rules; this fork defaults to the host's Unchipped setting |
 
 <details>
 <summary><b>Full gameplay and rules reference</b></summary>
@@ -116,7 +109,7 @@ The following is the upstream feature baseline.
 ### Survival and communication
 
 - Sleeping is disabled by default (`EnableSleep`).
-- Time-scale buttons are disabled. Do **not** try to re-enable them.
+- Time-scale buttons are disabled.
 - Friendly fire can be enabled with `PVP`.
 - Middle-click to mark a location for other players.
 - Stay near other players to share body temperature.
@@ -157,17 +150,6 @@ rule [rule name] [new value]
 
 </details>
 
-### Technical limitations
-
-The upstream mod is intended for simple co-op, not competitive multiplayer. It does not have:
-
-- Client-side prediction
-- Network ownership
-- Deterministic RNG
-- Anti-cheat
-
-These are upstream limitations; do not assume this fork has removed them unless explicitly documented.
-
 ## 06 / Console and development
 
 <details>
@@ -186,37 +168,33 @@ Clients need admin privileges to access server console mode. The upstream comman
 <details>
 <summary><b>Build from source</b></summary>
 
-1. Run `scripts/prepare_workspace.py` to copy the game and install BepInEx.
-2. Open the project (Visual Studio 2022 is recommended).
-3. Compile the project.
-4. Press F5.
-5. Launch multiple game instances manually or using scripts to test multiplayer.
-
-![Cat reaction](https://media1.tenor.com/m/qPyvaruhJsYAAAAd/drooling-cat-lord-im-one.gif)
+1. Work from a source checkout and read [CONTRIBUTING.md](./CONTRIBUTING.md).
+2. From the repository root, run `python scripts/prepare_workspace.py` and choose `Fullgame` to prepare a local game copy and install BepInEx into it.
+3. Open `CasualtiesTogether.sln` in Visual Studio 2022 and build the solution. Use the local game copy for testing.
 
 </details>
 
 ## 07 / Credits
 
-This fork would not exist without the original Casualties: Together team. The in-game **About** menu also contains credits.
+### <img src="./docs/icons/hearticon.png" width="20" alt=""> This fork would not exist without the original Casualties: Together team. The in-game **About** menu also contains credits.
 
 ### Fork
 
-[SomeEvilAce](https://github.com/SomeEvilAce) — fork maintainer; additions, fixes and reworks.
+[SomeEvilAce](https://github.com/SomeEvilAce): fork maintainer; additions, fixes and reworks.
 
-### Original project
+### <img src="./docs/icons/CraftingV2.png" width="20" alt=""> Original project
 
-- [Creature](https://github.com/creaturefeaturelarry) — upstream owner (as listed in the original README).
-- [Krokosha666](https://github.com/Krokosha666) — original developer (retired).
+- [Creature](https://github.com/creaturefeaturelarry): upstream owner (as listed in the original README).
+- [Krokosha666](https://github.com/Krokosha666): original developer (retired).
 
-### Original contributors
+### <img src="./docs/icons/star.png" width="20" alt=""> Original contributors
 
-- [Dune](https://github.com/Jyan-sei) — synchronization, optimizations, optimization/inventory/skin mod (MSR) merges, memory leak fixes, bug fixes, netcode, full release update, skin editor site.
-- [VtLoader](https://github.com/vtloader) — bug fixes and localization.
-- [Sharkmare](https://github.com/Sharkmare) — skin (MSR) fixes and improvements, UI and netcode fixes, bug fixes.
-- [Dogederp](https://github.com/dogederp) — Multiplayer Sprite Replacer (MSR) and its maintenance.
+- [Dune](https://github.com/Jyan-sei): synchronization, optimizations, optimization/inventory/skin mod (MSR) merges, memory leak fixes, bug fixes, netcode, full release update, skin editor site.
+- [VtLoader](https://github.com/vtloader): bug fixes and localization.
+- [Sharkmare](https://github.com/Sharkmare): skin (MSR) fixes and improvements, UI and netcode fixes, bug fixes.
+- [Dogederp](https://github.com/dogederp): Multiplayer Sprite Replacer (MSR) and its maintenance.
 
-[Gary the Cat](https://github.com/GarytheCat89), [Dannad](https://github.com/danxnader), [Meow](https://github.com/SprightlyHawk8), [Jimmyking](https://github.com/jimmyking9999999), [Kidihh](https://github.com/Kidihh), [Dawn](https://github.com/hehdawn), [mayzmae](https://github.com/mayzmae), ItsVoidSK — and all the playtesters.
+[Gary the Cat](https://github.com/GarytheCat89), [Dannad](https://github.com/danxnader), [Meow](https://github.com/SprightlyHawk8), [Jimmyking](https://github.com/jimmyking9999999), [Kidihh](https://github.com/Kidihh), [Dawn](https://github.com/hehdawn), [mayzmae](https://github.com/mayzmae), ItsVoidSK, and all the playtesters.
 
 <details>
 <summary><b>Original project's supporters (preserved credits)</b></summary>
@@ -229,9 +207,9 @@ This fork would not exist without the original Casualties: Together team. The in
 
 <div align="center">
 
-**Casualties: Together // Fork**  
+**Casualties: Unethical**  
 Built on the work of the original team. Developed further by SomeEvilAce.
 
-[Original repository](https://github.com/creaturefeaturelarry/casualties-together) · [Русский](README.ru.md)
+[Original Together](https://github.com/creaturefeaturelarry/casualties-together) · [License](./LICENSE) · [Русский](./README.ru.md)
 
 </div>
