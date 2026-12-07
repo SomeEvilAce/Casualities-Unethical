@@ -27,19 +27,13 @@ Maintained by [SomeEvilAce](https://github.com/SomeEvilAce). The fork is based o
 
 | | Feature | In this fork |
 | :---: | --- | --- |
-| <img src="./docs/icons/02_save_boxed.png" width="70" alt=""> | **Game Save** | Create, select, rename or archive multiplayer run slots. Your existing Together save stays under **Original slot**. The host can save mid-run, and each save card shows the mode, players, date and layer. |
-| <img src="./docs/icons/02_menu_boxed.png" width="70" alt=""> | **Menus** | The multiplayer menu, Game Save, Skins and player list were redesigned, with new layouts and transitions. The optional radial layout has shortcuts to **Multiplayer Settings**, **Players** and **Skins**. The original pause menu is still the default. |
+| <img src="./docs/icons/02_save_boxed.png" width="70" alt=""> | **Game Save** | Create, select, rename or archive multiplayer run slots. Your existing Together save stays under **Original slot**, and the host can save mid-run. Run cards show the mode, players, date and the layer you'll resume on.<br><br>New runs no longer inherit temporary player or item state. The 30-second player checkpoint timer is gone, but layer transitions still autosave. |
+| <img src="./docs/icons/02_menu_boxed.png" width="70" alt=""> | **Menus** | Redesigned the multiplayer menu, Game Save, Skins and player list, with new layouts and transitions. The optional radial layout has shortcuts to **Multiplayer Settings**, **Players** and **Skins**. The original pause menu is still the default. |
 | <img src="./docs/icons/02_pod_boxed.png" width="70" alt=""> | **Custom pod art** | Put `Gen/main.png` and an optional `Gen/alt.png` in a skin slot. The images stay local and aren't forcibly pixelated. |
-| <img src="./docs/icons/02_multiplayer_boxed.png" width="70" alt=""> | **Multiplayer** | Rejoin the last lobby after a disconnect. **Unchipped** follows the host by default, but each player can choose for themselves. |
+| <img src="./docs/icons/02_multiplayer_boxed.png" width="70" alt=""> | **Multiplayer** | Rejoin the last lobby after a disconnect. **Unchipped** follows the host by default, but players can choose for themselves.<br><br>Fixed sync for buildings, ropes, vines, dropped items and ammo counts during automatic fire. |
 | <img src="./docs/icons/02_ui_boxed.png" width="70" alt=""> | **UI fixes** | Menus no longer stack, and the **Skins** button stays clickable. |
 
-### Multiplayer stability & sync
-
-- Fixed sync issues that could make buildings, ropes and vines appear out of sync between players.
-- Fixed sync for dropped items and ammo counts during automatic fire.
-- New runs no longer inherit temporary player or item state from the previous run. Save cards show the layer where the run will actually resume.
-
-The 30-second player checkpoint timer was removed; layer transitions still autosave. For the full list, see the [forkA1 release notes](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases/tag/v5.5.6-fork.A1).
+For the full list, see the [forkA1 release notes](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases/tag/v5.5.6-fork.A1).
 
 ### What's next
 
