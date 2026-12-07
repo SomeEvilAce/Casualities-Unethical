@@ -52,7 +52,6 @@
 | <img src="./docs/icons/03_bepinex.png" width="32" alt=""> | **BepInEx 5.4.23.5 (Windows x64)** | [Скачать ZIP с BepInEx](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip). |
 | <img src="./docs/icons/-1_logo-boxed-indev-logo-while-we-searching-for-an-artist.png" width="32" alt=""> | **Casualties: Unethical (forkA1)** | В [файлах релиза](https://github.com/SomeEvilAce/Casualities-Unknown-Together-Fix/releases/tag/v5.5.6-fork.A1) скачай ZIP с модом, а не **Source code (zip)**. CUCoreLib уже в архиве. |
 
-<details>
 <summary><b>Установка на Windows</b></summary>
 
 1. В библиотеке Steam нажми правой кнопкой на **Casualties: Unknown** и выбери **Управление > Просмотреть локальные файлы**.
@@ -64,7 +63,6 @@
 
 5. Запусти игру из Steam. В главном меню должны появиться кнопки мультиплеера.
 
-</details>
 
 <details>
 <summary><b>Linux / Steam Deck (Proton)</b></summary>
