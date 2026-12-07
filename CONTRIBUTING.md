@@ -1,32 +1,36 @@
-# Contributing
+<div align="center">
+	<h3>Contributing to</h3>
+	<img src="./docs/icons/-1_logo-LIIIINEEEEEEE.png?raw=true" alt="Casualties: Unethical" width="640">
+</div>
 
-Casualties Together is a co-op mod. Fixes and small features are welcome. You do not need a perfect implementation, or a full design doc, just to make a PR.
+<hr>
 
-If the change is big, or you are not sure it is wanted, say so in the [Casualties Together discord](https://discord.gg/SA6H7mA6De) and ping Creature.
+Casualties: Unethical is a co-op mod for Casualties: Unknown, built on Casualties: Together. Bug fixes and small features are welcome. You don't need a perfect implementation or a full design doc to open a PR.
 
-## A change
-- If you use AI, say so. If we think you're using undisclosed AI, your change may be rejected on principle.
-- One problem per pull request when you can. Two unrelated fixes are harder to read than two small requests.
-- Comment your code. Don't make us spend an hour reading one small fix.
-- Leave the rest of the file alone. A drive-by reformat makes the real change impossible to see.
-- Play it if you can. Compiling is not the same as a host and a client actually doing the thing.
-- Say which side you tried. A lot of bugs only show up for the person who is not the host, and vice versa.
+Thinking about a bigger change? Open an issue in this repo first so we can talk it through before you spend time building it.
 
+## Before opening a Pull Request
 
-## Pull request
+- Keep it to one fix or feature when you can. Leave unrelated formatting changes out.
+- Explain anything that isn't obvious from the code. No need to comment every line.
+- If you used AI to write or substantially revise the code, mention what it helped with and what you checked yourself.
+- If the change affects co-op, try it with a host and a client if you can. A successful build doesn't tell us whether it works in a lobby.
+- If you only tested one side or didn't test in-game, just say so.
 
-Put this in the pull request description. If you already opened it, a comment with the same headings is fine. Blank sections are ok. "I don't know" is a fine answer.
+## Pull Request description
 
-```
-### What
-One or two sentences. What does a player see that they did not see before.
+Copy this into the Pull Request description. Short answers are fine!
 
-### Why
-The bug, the annoyance, or any reasoning you have for making the change you did. Even just "I think this feature would be cool" is fine, as long as we know.
+```md
+### What changed?
+What will players notice? If it's an internal change, what does it fix?
 
-### Tried (mainly for bug fixing, so we can replicate it if needed)
-- Game: demo or full, and the version if you know it
-- Played as: host, client, or both
-- What I actually did in game:
+### Why?
+What bug, annoyance, or idea led to this change?
 
+### How I tested it
+- Game version:
+- Mod version or commit:
+- Tested as: solo / host / client / both / not tested in-game
+- Steps and result:
 ```
